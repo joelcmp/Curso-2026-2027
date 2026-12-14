@@ -1,0 +1,62 @@
+#principal{
+    background-color: #d6c805;
+    justify-content:center;
+    padding: 10px;
+    border-radius: solid brown 3px;
+    max-width: 500px;
+}
+
+title{
+    color: blanchedalmond;
+    justify-content: center;
+    padding: 1em;
+}
+
+h1{
+    color: blanchedalmond;
+    background-color: brown;
+}
+
+p{
+    color: brown;
+    font:bold;
+    font-size: large;
+}
+
+form{
+    border: 1px solid brown 2px;
+    color: orangered;
+    background-color: blanchedalmond;
+    margin: 10px;
+    line-height: 2em;
+}
+
+ul{
+    border: 1px solid brown 2px;
+    color: orangered;
+    background-color: blanchedalmond;
+    margin: 10px;
+    line-height: 2em;
+}
+
+ol{
+    border: 1px solid brown 2px;
+    color: orangered;
+    background-color: blanchedalmond;
+    margin: 10px;
+    line-height: 2em;
+}
+
+button{
+    width: 500px; margin: 0 auto;
+    color:brown;
+    background-color: blanchedalmond;
+    border:none;
+    width: 50%;
+    width:bold;
+}
+
+img{
+    justify-content: center;
+    border:solid brown 2px;
+}

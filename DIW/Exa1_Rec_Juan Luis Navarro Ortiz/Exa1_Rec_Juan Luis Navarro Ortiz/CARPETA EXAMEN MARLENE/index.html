@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid CF - Página de Socios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header class="cabecera">
+            <img src="img/realmadrid.jpg" alt="Escudo del Real Madrid" class="logo">
+            <h1>Real Madrid Club de Fútbol</h1>
+        </header>
+
+        <p>
+            Bienvenido a la página oficial de ejemplo del Real Madrid CF. Aquí podrás
+            consultar información sobre el club, ver datos de jugadores y plantillas,
+            y formalizar tu solicitud para hacerte socio del mejor club del mundo.
+        </p>
+
+        <h3>Leyendas del Real Madrid</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Jugador</th>
+                    <th>Posición</th>
+                    <th>Títulos</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Alfredo Di Stéfano</td>
+                    <td>Delantero</td>
+                    <td>8 Ligas</td>
+                </tr>
+                <tr>
+                    <td>Raúl González</td>
+                    <td>Delantero</td>
+                    <td>6 Ligas</td>
+                </tr>
+                <tr>
+                    <td>Cristiano Ronaldo</td>
+                    <td>Delantero</td>
+                    <td>4 Champions</td>
+                </tr>
+                <tr>
+                    <td>Iker Casillas</td>
+                    <td>Portero</td>
+                    <td>5 Ligas</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Próximos Partidos</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Rival</th>
+                    <th>Competición</th>
+                    <th>Estadio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>FC Barcelona</td>
+                    <td>LaLiga</td>
+                    <td>Santiago Bernabéu</td>
+                </tr>
+                <tr>
+                    <td>Manchester City</td>
+                    <td>Champions League</td>
+                    <td>Etihad Stadium</td>
+                </tr>
+                <tr>
+                    <td>Atlético de Madrid</td>
+                    <td>Copa del Rey</td>
+                    <td>Santiago Bernabéu</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Hazte Socio del Real Madrid</h3>
+        <form action="#" method="post">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" min="18" max="120" placeholder="Debes ser mayor de 18 años" required>
+
+            <label for="tipo_socio">Tipo de socio:</label>
+            <select id="tipo_socio" name="tipo_socio">
+                <option value="adulto">Socio adulto</option>
+                <option value="juvenil">Socio juvenil</option>
+                <option value="internacional">Socio internacional</option>
+                <option value="vitalicio">Socio vitalicio</option>
+            </select>
+
+            <label for="mensaje">¿Por qué quieres ser socio del Real Madrid?</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos tu historia..."></textarea>
+
+            <button type="submit">Enviar solicitud</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
